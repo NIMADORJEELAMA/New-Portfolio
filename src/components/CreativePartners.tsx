@@ -2,6 +2,7 @@
 
 import React, { useRef, useState, useEffect } from "react";
 import { projects } from "@/lib/constants";
+import Image from "next/image";
 
 type Project = {
   id: number;
@@ -104,7 +105,7 @@ export default function CreativePartners() {
           Projects
         </h2>
         <p className="text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          "Crafted with passion, built with purpose."
+          'Crafted with passion, built with purpose.'
         </p>
       </div>
 
@@ -145,7 +146,7 @@ export default function CreativePartners() {
                   }}
                   aria-label={`Select ${p.name}'s work`}
                 >
-                  <img
+                  <Image
                     src={p.thumbnail}
                     alt={p.name}
                     className="w-full h-full object-cover pointer-events-none transition-transform duration-300"
@@ -220,7 +221,7 @@ export default function CreativePartners() {
                 className="w-full rounded-2xl shadow-2xl transition-transform duration-300 group-hover:scale-[1.02]"
               />
             ) : (
-              <img
+              <Image
                 src={selected.media}
                 alt={selected.showcase}
                 className="w-full rounded-2xl shadow-2xl transition-transform duration-300 group-hover:scale-[1.02] object-cover aspect-[4/3]"
