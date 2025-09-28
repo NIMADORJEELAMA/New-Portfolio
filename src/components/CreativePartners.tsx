@@ -2,7 +2,6 @@
 
 import React, { useRef, useState, useEffect } from "react";
 import { projects } from "@/lib/constants";
-import Image from "next/image";
 
 type Project = {
   id: number;
@@ -146,7 +145,7 @@ export default function CreativePartners() {
                   }}
                   aria-label={`Select ${p.name}'s work`}
                 >
-                  <Image
+                  <img
                     src={p.thumbnail}
                     alt={p.name}
                     className="w-full h-full object-cover pointer-events-none transition-transform duration-300"
@@ -221,7 +220,7 @@ export default function CreativePartners() {
                 className="w-full rounded-2xl shadow-2xl transition-transform duration-300 group-hover:scale-[1.02]"
               />
             ) : (
-              <Image
+              <img
                 src={selected.media}
                 alt={selected.showcase}
                 className="w-full rounded-2xl shadow-2xl transition-transform duration-300 group-hover:scale-[1.02] object-cover aspect-[4/3]"
